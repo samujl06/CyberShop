@@ -23,5 +23,11 @@
     "eslint-config-next": "16.4.6",
     "prisma": "^7.9.1",
     "tsx": "^4.23.15"
-  }
+  },
+    "scripts": {
+  "dev": "next dev",
+  "build": "prisma generate && next build",
+  "start": "next start",
+  "lint": "eslint"
+}
 }
