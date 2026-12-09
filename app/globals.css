@@ -1,0 +1,483 @@
+:root {
+    --fondo: #0b0e17;
+    --tarjeta: #171c2c;
+    --morado: #7c3aed;
+    --morado-claro: #a78bfa;
+    --azul: #38bdf8;
+    --blanco: #ffffff;
+    --texto: #b4bed0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--blanco);
+}
+
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 35px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--morado-claro);
+    text-shadow: 0 0 15px var(--morado);
+    margin-bottom: 40px;
+}
+
+.listado {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background-color: var(--tarjeta);
+    padding: 25px;
+    border: 1px solid var(--morado);
+    border-radius: 10px;
+    box-shadow: 0 0 10px #7c3aed30;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--azul);
+    box-shadow: 0 0 20px #38bdf850;
+}
+
+.card h2 {
+    color: var(--morado-claro);
+    font-size: 23px;
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--morado);
+}
+
+.card p {
+    color: var(--texto);
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.card h3 {
+    color: var(--azul);
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.card ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+}
+
+.card li {
+    background-color: #2e2050;
+    color: #c4b5fd;
+    border: 1px solid var(--morado);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+button {
+    background: linear-gradient(90deg, var(--morado), #2563eb);
+    color: var(--blanco);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    box-shadow: 0 0 15px var(--morado);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .listado {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+}
+
+
+.cabecera {
+    background-color: var(--tarjeta);
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--morado);
+    box-shadow: 0 0 15px #7c3aed40;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--morado-claro);
+    text-shadow: 0 0 10px var(--morado);
+}
+
+.cabecera nav {
+    display: flex;
+    gap: 25px;
+}
+
+.cabecera nav a {
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.cabecera nav a:hover {
+    background-color: var(--morado);
+    color: var(--blanco);
+}
+
+
+.hero {
+    background: linear-gradient(135deg, #171c2c, #2e1050);
+    border: 1px solid var(--morado);
+    border-radius: 20px;
+    text-align: center;
+    padding: 90px 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 25px #7c3aed30;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: var(--texto);
+    font-size: 18px;
+}
+
+.hero p:first-child {
+    color: var(--azul);
+    letter-spacing: 3px;
+}
+
+.boton {
+    display: inline-block;
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    color: var(--blanco);
+    padding: 15px 30px;
+    margin-top: 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    box-shadow: 0 0 25px var(--morado);
+    transform: scale(1.05);
+}
+
+.inicio .card {
+    text-align: center;
+}
+
+
+.pie {
+    background-color: var(--tarjeta);
+    color: var(--texto);
+    border-top: 1px solid var(--morado);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 800px) {
+    .cabecera {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cabecera nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+
+/* DETALLES DE VIDEOJUEGOS */
+
+.detalle {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: var(--tarjeta);
+    border: 1px solid var(--morado);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 0 25px #7c3aed40;
+}
+
+.detalle h2 {
+    color: var(--morado-claro);
+    border-bottom: 1px solid var(--morado);
+    padding-bottom: 15px;
+}
+
+.detalle p {
+    color: var(--texto);
+    line-height: 1.8;
+}
+
+.detalle h3 {
+    color: var(--azul);
+}
+
+.detalle ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.detalle li {
+    background-color: #2e2050;
+    color: #c4b5fd;
+    border: 1px solid var(--morado);
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.card .boton {
+    display: block;
+    text-align: center;
+}
+
+/* FORMULARIOS CYBERSHOP */
+
+.acciones {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 30px;
+}
+
+.formulario {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 40px;
+    background-color: var(--tarjeta);
+    border: 1px solid var(--morado);
+    border-radius: 20px;
+    box-shadow: 0 0 25px #7c3aed40;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.formulario label {
+    font-weight: bold;
+    color: var(--morado-claro);
+}
+
+.formulario input,
+.formulario textarea,
+.formulario select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--morado);
+    border-radius: 8px;
+    background-color: var(--fondo);
+    color: var(--blanco);
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.formulario input:focus,
+.formulario textarea:focus,
+.formulario select:focus {
+    outline: 2px solid var(--azul);
+    box-shadow: 0 0 10px #38bdf830;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+.formulario button {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.cancelar {
+    text-align: center;
+    color: var(--texto);
+    padding: 10px;
+}
+
+.cancelar:hover {
+    color: var(--azul);
+}
+
+
+.opciones {
+    border: 1px solid var(--morado);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.opciones legend {
+    color: var(--azul);
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.opciones label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #2e2050;
+    border: 1px solid var(--morado);
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.opciones label:hover {
+    border-color: var(--azul);
+}
+
+.formulario input[type="checkbox"] {
+    width: auto;
+    accent-color: var(--morado);
+    cursor: pointer;
+}
+
+
+.accionesDetalle {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.editar {
+    background-color: var(--azul);
+    color: #0b0e17;
+}
+
+.editar:hover {
+    background-color: #7dd3fc;
+    box-shadow: 0 0 15px #38bdf850;
+}
+
+
+.eliminar {
+    background-color: #be123c;
+    color: white;
+    border: 1px solid #fb7185;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.eliminar:hover {
+    background-color: #e11d48;
+    box-shadow: 0 0 15px #e11d4860;
+}
+
+.accionesDetalle {
+    align-items: center;
+}
+
+.accionesDetalle form {
+    margin: 0;
+}
+
+.imagenProducto {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background-color: #0b0e17;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #7c3aed;
+}
+
+.imagenDetalle {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: 450px;
+    object-fit: contain;
+    margin: 20px auto;
+    border-radius: 12px;
+    background-color: #0b0e17;
+    box-shadow: 0 0 15px #7c3aed66;
+}
+
+.imagenFormulario {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: 300px;
+    object-fit: contain;
+    margin: 15px auto;
+    border-radius: 12px;
+    background-color: #0b0e17;
+    border: 2px solid #7c3aed;
+    box-shadow: 0 0 15px #7c3aed55;
+}
