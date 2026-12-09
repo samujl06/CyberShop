@@ -44,3 +44,8 @@ next-env.d.ts
 # prisma
 /app/generated/prisma
 /src/generated/prisma
+
+# AI tools
+/.agents/
+/.claude/
+/.windsurf/
